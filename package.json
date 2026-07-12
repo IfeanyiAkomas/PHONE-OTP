@@ -1,0 +1,1 @@
+{"name":"phone-otp","version":"1.0.0","description":"REST API server for issuing and verifying phone OTP codes with pluggable delivery providers.","main":"src/server.js","type":"commonjs","scripts":{"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test"},"keywords":["otp","phone","sms","api","nodejs"],"license":"MIT"}
